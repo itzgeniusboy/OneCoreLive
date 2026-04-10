@@ -1,0 +1,5 @@
+{
+  "name": "OneCore Info Bot",
+  "description": "A powerful Telegram bot for OSINT and user information lookup. Features include phone, IP, username, and email breach checks.",
+  "requestFramePermissions": []
+}
